@@ -1,0 +1,147 @@
+/* Global Sytle */
+:root {
+    --color-primary: #FE4822;
+
+}
+
+* {
+    box-sizing: border-box;
+    scroll-padding-top: 50px;
+}
+
+body {
+    background-color: #FFFAEA;
+}
+
+.bg-pink {
+    background-color: #FFEDD4;
+}
+
+a,
+span {
+    display: inline-block;
+}
+
+.bg-primarys {
+    background-color: #FE4822;
+}
+.gradients-color{
+    background-color: #FF6900;
+}
+
+.primary-color {
+    color: #FE4822;
+}
+
+.icon-social {
+    background-color: #AC60FD;
+}
+
+.w-60 {
+    width: 50px;
+}
+
+.w-40 {
+    width: 40px;
+}
+.h-40{
+    height: 40px;
+}
+.w-30{
+    width: 30px;
+}
+.h-30 {
+    height: 30px;
+}
+
+.h-60 {
+    height: 50px;
+}
+
+.secondary-color {
+    color: #4A5565;
+}
+
+.i-color {
+    color: #99A1AF;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.fs-7 {
+    font-size: 0.9rem;
+}
+
+.scroll-color {
+    color: #FEA69A;
+}
+
+.border-primarys {
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.bg-badge {
+    background-color: #DBFCE7;
+}
+
+/* ============================== */
+
+/* Start Navbar */
+.navbar-nav .nav-link.active {
+    color: #4A5565;
+}
+
+.navbar-nav .nav-link.active:hover {
+    color: var(--color-primary);
+}
+
+.nav-link {
+    color: #4A5565;
+}
+
+.nav-link:hover {
+    color: var(--color-primary);
+}
+
+/* End Navbar */
+
+/* Start Layout-section */
+
+.layout-section .inner {
+    background-image: url(../images/bbq-pulled-pork.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+
+.layout-section .inner .inner-content {
+    bottom: 20px;
+}
+
+.border-pink {
+    border-top: 1px solid #FEA69A;
+    border-right: 1px solid #FEA69A;
+
+}
+
+.nav-tabs .nav-link.active {
+    color: #FE4822;
+    background-color: #FFFAEA;
+}
+
+.nav-tabs .nav-link {
+    border: transparent;
+    background-color: #FFFAEA;
+}
+.btn-click{
+    background: linear-gradient(to right, #FF6900 , #FC3334);
+    transition: transform 500ms;
+}
+.btn-click:hover{
+    background: linear-gradient(to right, #F03400 , #E80008);
+    transform: scale(1.1);
+}
+
+/* End Layout-section */
